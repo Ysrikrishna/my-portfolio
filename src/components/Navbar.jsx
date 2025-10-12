@@ -9,7 +9,7 @@ const Navbar = () => {
   const [toggle, setToggle] = useState(false);
 
   const toggleResume = () => {
-    const resumeUrl = '/Resume.pdf';
+    const resumeUrl = '/YSKResume.pdf';
     window.open(resumeUrl);
   };
 
@@ -63,7 +63,7 @@ const Navbar = () => {
           >
             <img src={logo} alt="logo" className="w-9 h-9 object-contain" />
             <p className="text-white text-[20px] font-bold cursor-pointer flex">
-              Yarakaraju&nbsp;
+              Y&nbsp;
               <span className="sm:block hidden">Sri Krishna</span>
             </p>
           </Link>

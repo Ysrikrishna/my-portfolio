@@ -3,6 +3,7 @@ import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 import { DRACOLoader } from "three/addons/loaders/DRACOLoader";
 import CanvasLoader from "../Loader";
+import { m } from "framer-motion";
 
 const ComputerModel = ({ isMobile }) => {
   const { scene } = useGLTF(
@@ -66,7 +67,7 @@ const ComputersCanvas = () => {
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls
           enableZoom={false}
-          maxPolarAngle={Math.PI / 2}
+          maxPolarAngle={Math.PI/2 }
           minPolarAngle={Math.PI / 2}
         />
         <MemoizedComputerModel isMobile={isMobile} />
