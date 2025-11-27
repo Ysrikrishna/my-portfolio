@@ -9,7 +9,7 @@ const Navbar = () => {
   const [toggle, setToggle] = useState(false);
 
   const toggleResume = () => {
-    const resumeUrl = '/YSKResume.pdf';
+    const resumeUrl = ' /my-portfolio/YSKResume.pdf';
     window.open(resumeUrl);
   };
 
